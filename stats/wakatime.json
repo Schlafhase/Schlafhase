@@ -5,13 +5,13 @@
     "is_coding_activity_visible": true,
     "is_other_usage_visible": true,
     "status": "ok",
-    "start": "2016-11-29T19:47:07Z",
-    "end": "2026-11-29T23:59:59Z",
+    "start": "2016-11-30T05:35:02Z",
+    "end": "2026-11-30T23:59:59Z",
     "range": "all_time",
     "human_readable_range": "All Time",
-    "total_seconds": 2472643,
+    "total_seconds": 2475302,
     "daily_average": 677,
-    "human_readable_total": "686h 50m 43s",
+    "human_readable_total": "687h 35m 2s",
     "human_readable_daily_average": "11m 17s",
     "languages": [
       {
@@ -20,7 +20,7 @@
         "text": "308h 23m",
         "hours": 308,
         "minutes": 23,
-        "percent": 44.9,
+        "percent": 44.85,
         "digital": "308:23:47",
         "color": "#7355dd"
       },
@@ -30,7 +30,7 @@
         "text": "56h 1m",
         "hours": 56,
         "minutes": 1,
-        "percent": 8.16,
+        "percent": 8.15,
         "digital": "56:01:45",
         "color": "#083fa1"
       },
@@ -60,7 +60,7 @@
         "text": "31h 26m",
         "hours": 31,
         "minutes": 26,
-        "percent": 4.58,
+        "percent": 4.57,
         "digital": "31:26:51",
         "color": "#3178c6"
       },
@@ -70,7 +70,7 @@
         "text": "29h 18m",
         "hours": 29,
         "minutes": 18,
-        "percent": 4.27,
+        "percent": 4.26,
         "digital": "29:18:25",
         "color": "#512be4"
       },
@@ -80,7 +80,7 @@
         "text": "27h 6m",
         "hours": 27,
         "minutes": 6,
-        "percent": 3.95,
+        "percent": 3.94,
         "digital": "27:06:34",
         "color": "#f1e05a"
       },
@@ -100,7 +100,7 @@
         "text": "24h 54m",
         "hours": 24,
         "minutes": 54,
-        "percent": 3.63,
+        "percent": 3.62,
         "digital": "24:54:33",
         "color": "#3572A5"
       },
@@ -160,9 +160,19 @@
         "text": "14h 19m",
         "hours": 14,
         "minutes": 19,
-        "percent": 2.09,
+        "percent": 2.08,
         "digital": "14:19:42",
         "color": "#3D6117"
+      },
+      {
+        "name": "Typst",
+        "total_seconds": 51455,
+        "text": "14h 17m",
+        "hours": 14,
+        "minutes": 17,
+        "percent": 2.08,
+        "digital": "14:17:35",
+        "color": "#239dad"
       },
       {
         "name": "QML",
@@ -173,16 +183,6 @@
         "percent": 2.07,
         "digital": "14:14:07",
         "color": "#44a51c"
-      },
-      {
-        "name": "Typst",
-        "total_seconds": 48796,
-        "text": "13h 33m",
-        "hours": 13,
-        "minutes": 33,
-        "percent": 1.97,
-        "digital": "13:33:16",
-        "color": "#239dad"
       },
       {
         "name": "INI",
@@ -280,7 +280,7 @@
         "text": "6h 50m",
         "hours": 6,
         "minutes": 50,
-        "percent": 1.0,
+        "percent": 0.99,
         "digital": "06:50:11",
         "color": "#DA3434"
       },
