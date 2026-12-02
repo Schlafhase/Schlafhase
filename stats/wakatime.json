@@ -5,33 +5,33 @@
     "is_coding_activity_visible": true,
     "is_other_usage_visible": true,
     "status": "ok",
-    "start": "2016-12-01T00:46:26Z",
-    "end": "2026-12-01T23:59:59Z",
+    "start": "2016-12-02T09:54:51Z",
+    "end": "2026-12-02T23:59:59Z",
     "range": "all_time",
     "human_readable_range": "All Time",
-    "total_seconds": 2475302,
-    "daily_average": 677,
-    "human_readable_total": "687h 35m 2s",
-    "human_readable_daily_average": "11m 17s",
+    "total_seconds": 2479542,
+    "daily_average": 678,
+    "human_readable_total": "688h 45m 42s",
+    "human_readable_daily_average": "11m 18s",
     "languages": [
       {
         "name": "C#",
-        "total_seconds": 1110227,
-        "text": "308h 23m",
+        "total_seconds": 1110828,
+        "text": "308h 33m",
         "hours": 308,
-        "minutes": 23,
-        "percent": 44.85,
-        "digital": "308:23:47",
+        "minutes": 33,
+        "percent": 44.8,
+        "digital": "308:33:48",
         "color": "#7355dd"
       },
       {
         "name": "Markdown",
-        "total_seconds": 201705,
-        "text": "56h 1m",
+        "total_seconds": 201945,
+        "text": "56h 5m",
         "hours": 56,
-        "minutes": 1,
-        "percent": 8.15,
-        "digital": "56:01:45",
+        "minutes": 5,
+        "percent": 8.14,
+        "digital": "56:05:45",
         "color": "#083fa1"
       },
       {
@@ -40,7 +40,7 @@
         "text": "41h 1m",
         "hours": 41,
         "minutes": 1,
-        "percent": 5.97,
+        "percent": 5.96,
         "digital": "41:01:30",
         "color": "#555555"
       },
@@ -50,7 +50,7 @@
         "text": "31h 35m",
         "hours": 31,
         "minutes": 35,
-        "percent": 4.6,
+        "percent": 4.59,
         "digital": "31:35:47",
         "color": "#f34b7d"
       },
@@ -90,7 +90,7 @@
         "text": "24h 57m",
         "hours": 24,
         "minutes": 57,
-        "percent": 3.63,
+        "percent": 3.62,
         "digital": "24:57:49",
         "color": "#888888"
       },
@@ -110,7 +110,7 @@
         "text": "24h 4m",
         "hours": 24,
         "minutes": 4,
-        "percent": 3.5,
+        "percent": 3.49,
         "digital": "24:04:16",
         "color": "#000080"
       },
@@ -120,7 +120,7 @@
         "text": "22h 49m",
         "hours": 22,
         "minutes": 49,
-        "percent": 3.32,
+        "percent": 3.31,
         "digital": "22:49:21",
         "color": "#00ADD8"
       },
@@ -130,7 +130,7 @@
         "text": "20h 32m",
         "hours": 20,
         "minutes": 32,
-        "percent": 2.99,
+        "percent": 2.98,
         "digital": "20:32:56",
         "color": "#663399"
       },
@@ -146,12 +146,12 @@
       },
       {
         "name": "musubi-module",
-        "total_seconds": 54723,
-        "text": "15h 12m",
-        "hours": 15,
-        "minutes": 12,
-        "percent": 2.21,
-        "digital": "15:12:03",
+        "total_seconds": 58014,
+        "text": "16h 6m",
+        "hours": 16,
+        "minutes": 6,
+        "percent": 2.34,
+        "digital": "16:06:54",
         "color": "#888888"
       },
       {
@@ -190,7 +190,7 @@
         "text": "12h 24m",
         "hours": 12,
         "minutes": 24,
-        "percent": 1.81,
+        "percent": 1.8,
         "digital": "12:24:43",
         "color": "#d1dbe0"
       },
@@ -210,7 +210,7 @@
         "text": "11h 10m",
         "hours": 11,
         "minutes": 10,
-        "percent": 1.63,
+        "percent": 1.62,
         "digital": "11:10:36",
         "color": "#0060ac"
       },
@@ -225,6 +225,16 @@
         "color": "#e34c26"
       },
       {
+        "name": "musubi",
+        "total_seconds": 32581,
+        "text": "9h 3m",
+        "hours": 9,
+        "minutes": 3,
+        "percent": 1.31,
+        "digital": "09:03:01",
+        "color": "#888888"
+      },
+      {
         "name": "YAML",
         "total_seconds": 32473,
         "text": "9h 1m",
@@ -233,16 +243,6 @@
         "percent": 1.31,
         "digital": "09:01:13",
         "color": "#cb171e"
-      },
-      {
-        "name": "musubi",
-        "total_seconds": 31743,
-        "text": "8h 49m",
-        "hours": 8,
-        "minutes": 49,
-        "percent": 1.28,
-        "digital": "08:49:03",
-        "color": "#888888"
       },
       {
         "name": "C/C++",
@@ -290,7 +290,7 @@
         "text": "6h 5m",
         "hours": 6,
         "minutes": 5,
-        "percent": 0.89,
+        "percent": 0.88,
         "digital": "06:05:24",
         "color": "#b845fc"
       },
@@ -1355,7 +1355,7 @@
         "color": "#888888"
       }
     ],
-    "streak": 0
+    "streak": 1
   },
   "trust_factor": {
     "trust_level": "blue",
