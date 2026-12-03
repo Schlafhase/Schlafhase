@@ -5,23 +5,23 @@
     "is_coding_activity_visible": true,
     "is_other_usage_visible": true,
     "status": "ok",
-    "start": "2016-12-02T09:54:51Z",
-    "end": "2026-12-02T23:59:59Z",
+    "start": "2016-12-03T14:16:57Z",
+    "end": "2026-12-03T23:59:59Z",
     "range": "all_time",
     "human_readable_range": "All Time",
-    "total_seconds": 2479542,
-    "daily_average": 678,
-    "human_readable_total": "688h 45m 42s",
-    "human_readable_daily_average": "11m 18s",
+    "total_seconds": 2481317,
+    "daily_average": 679,
+    "human_readable_total": "689h 15m 17s",
+    "human_readable_daily_average": "11m 19s",
     "languages": [
       {
         "name": "C#",
-        "total_seconds": 1110828,
-        "text": "308h 33m",
+        "total_seconds": 1112366,
+        "text": "308h 59m",
         "hours": 308,
-        "minutes": 33,
-        "percent": 44.8,
-        "digital": "308:33:48",
+        "minutes": 59,
+        "percent": 44.83,
+        "digital": "308:59:26",
         "color": "#7355dd"
       },
       {
@@ -40,7 +40,7 @@
         "text": "41h 1m",
         "hours": 41,
         "minutes": 1,
-        "percent": 5.96,
+        "percent": 5.95,
         "digital": "41:01:30",
         "color": "#555555"
       },
@@ -50,7 +50,7 @@
         "text": "31h 35m",
         "hours": 31,
         "minutes": 35,
-        "percent": 4.59,
+        "percent": 4.58,
         "digital": "31:35:47",
         "color": "#f34b7d"
       },
@@ -60,7 +60,7 @@
         "text": "31h 26m",
         "hours": 31,
         "minutes": 26,
-        "percent": 4.57,
+        "percent": 4.56,
         "digital": "31:26:51",
         "color": "#3178c6"
       },
@@ -70,7 +70,7 @@
         "text": "29h 18m",
         "hours": 29,
         "minutes": 18,
-        "percent": 4.26,
+        "percent": 4.25,
         "digital": "29:18:25",
         "color": "#512be4"
       },
@@ -80,7 +80,7 @@
         "text": "27h 6m",
         "hours": 27,
         "minutes": 6,
-        "percent": 3.94,
+        "percent": 3.93,
         "digital": "27:06:34",
         "color": "#f1e05a"
       },
@@ -100,7 +100,7 @@
         "text": "24h 54m",
         "hours": 24,
         "minutes": 54,
-        "percent": 3.62,
+        "percent": 3.61,
         "digital": "24:54:33",
         "color": "#3572A5"
       },
@@ -140,7 +140,7 @@
         "text": "17h 3m",
         "hours": 17,
         "minutes": 3,
-        "percent": 2.48,
+        "percent": 2.47,
         "digital": "17:03:26",
         "color": "#888888"
       },
@@ -170,7 +170,7 @@
         "text": "14h 17m",
         "hours": 14,
         "minutes": 17,
-        "percent": 2.08,
+        "percent": 2.07,
         "digital": "14:17:35",
         "color": "#239dad"
       },
@@ -226,12 +226,12 @@
       },
       {
         "name": "musubi",
-        "total_seconds": 32581,
-        "text": "9h 3m",
+        "total_seconds": 32773,
+        "text": "9h 6m",
         "hours": 9,
-        "minutes": 3,
-        "percent": 1.31,
-        "digital": "09:03:01",
+        "minutes": 6,
+        "percent": 1.32,
+        "digital": "09:06:13",
         "color": "#888888"
       },
       {
@@ -250,7 +250,7 @@
         "text": "8h 34m",
         "hours": 8,
         "minutes": 34,
-        "percent": 1.25,
+        "percent": 1.24,
         "digital": "08:34:40",
         "color": "#888888"
       },
@@ -336,12 +336,12 @@
       },
       {
         "name": "Nushell",
-        "total_seconds": 15206,
-        "text": "4h 13m",
+        "total_seconds": 15469,
+        "text": "4h 17m",
         "hours": 4,
-        "minutes": 13,
-        "percent": 0.61,
-        "digital": "04:13:26",
+        "minutes": 17,
+        "percent": 0.62,
+        "digital": "04:17:49",
         "color": "#4E9906"
       },
       {
@@ -530,7 +530,7 @@
         "text": "1h 16m",
         "hours": 1,
         "minutes": 16,
-        "percent": 0.19,
+        "percent": 0.18,
         "digital": "01:16:30",
         "color": "#ff9900"
       },
@@ -1355,7 +1355,7 @@
         "color": "#888888"
       }
     ],
-    "streak": 1
+    "streak": 2
   },
   "trust_factor": {
     "trust_level": "blue",
