@@ -6,13 +6,13 @@ I'm Linus, a student from Germany. I like to develop creative C# apps in my free
 My commit messages are getting better.
 
 ### Statistics 😀
-**Total time:** 690h 52s
+**Total time:** 690h 40m 53s
 
 **Current editor:** [Neovim](https://neovim.io/)
 
 **Languages**
 
-- **C#**: 309h 35m (44.9%)
+- **C#**: 310h 15m (44.9%)
 - **Markdown**: 56h 5m (8.1%)
 - **C**: 41h 1m (5.9%)
 - **C++**: 31h 35m (4.6%)
@@ -27,5 +27,5 @@ My commit messages are getting better.
 - **Other**: 17h 3m (2.5%)
 - **musubi-module**: 16h 6m (2.3%)
 - **TeX**: 14h 19m (2.1%)
-> **Last updated:** 2026-12-04 12:22 UTC
+> **Last updated:** 2026-12-05 05:33 UTC
 
