@@ -5,23 +5,23 @@
     "is_coding_activity_visible": true,
     "is_other_usage_visible": true,
     "status": "ok",
-    "start": "2016-12-07T05:37:21Z",
-    "end": "2026-12-07T23:59:59Z",
+    "start": "2016-12-08T01:02:57Z",
+    "end": "2026-12-08T23:59:59Z",
     "range": "all_time",
     "human_readable_range": "All Time",
-    "total_seconds": 2488707,
-    "daily_average": 681,
-    "human_readable_total": "691h 18m 27s",
-    "human_readable_daily_average": "11m 21s",
+    "total_seconds": 2493767,
+    "daily_average": 682,
+    "human_readable_total": "692h 42m 47s",
+    "human_readable_daily_average": "11m 22s",
     "languages": [
       {
         "name": "C#",
-        "total_seconds": 1117873,
-        "text": "310h 31m",
-        "hours": 310,
-        "minutes": 31,
-        "percent": 44.92,
-        "digital": "310:31:13",
+        "total_seconds": 1119682,
+        "text": "311h 1m",
+        "hours": 311,
+        "minutes": 1,
+        "percent": 44.9,
+        "digital": "311:01:22",
         "color": "#7355dd"
       },
       {
@@ -30,7 +30,7 @@
         "text": "56h 14m",
         "hours": 56,
         "minutes": 14,
-        "percent": 8.14,
+        "percent": 8.12,
         "digital": "56:14:31",
         "color": "#083fa1"
       },
@@ -40,7 +40,7 @@
         "text": "41h 1m",
         "hours": 41,
         "minutes": 1,
-        "percent": 5.93,
+        "percent": 5.92,
         "digital": "41:01:30",
         "color": "#555555"
       },
@@ -50,7 +50,7 @@
         "text": "31h 35m",
         "hours": 31,
         "minutes": 35,
-        "percent": 4.57,
+        "percent": 4.56,
         "digital": "31:35:47",
         "color": "#f34b7d"
       },
@@ -60,7 +60,7 @@
         "text": "31h 26m",
         "hours": 31,
         "minutes": 26,
-        "percent": 4.55,
+        "percent": 4.54,
         "digital": "31:26:51",
         "color": "#3178c6"
       },
@@ -70,7 +70,7 @@
         "text": "29h 18m",
         "hours": 29,
         "minutes": 18,
-        "percent": 4.24,
+        "percent": 4.23,
         "digital": "29:18:25",
         "color": "#512be4"
       },
@@ -80,7 +80,7 @@
         "text": "27h 14m",
         "hours": 27,
         "minutes": 14,
-        "percent": 3.94,
+        "percent": 3.93,
         "digital": "27:14:51",
         "color": "#f1e05a"
       },
@@ -90,7 +90,7 @@
         "text": "24h 57m",
         "hours": 24,
         "minutes": 57,
-        "percent": 3.61,
+        "percent": 3.6,
         "digital": "24:57:49",
         "color": "#888888"
       },
@@ -110,7 +110,7 @@
         "text": "24h 4m",
         "hours": 24,
         "minutes": 4,
-        "percent": 3.48,
+        "percent": 3.47,
         "digital": "24:04:16",
         "color": "#000080"
       },
@@ -120,7 +120,7 @@
         "text": "22h 49m",
         "hours": 22,
         "minutes": 49,
-        "percent": 3.3,
+        "percent": 3.29,
         "digital": "22:49:21",
         "color": "#00ADD8"
       },
@@ -136,22 +136,22 @@
       },
       {
         "name": "Other",
-        "total_seconds": 61406,
-        "text": "17h 3m",
+        "total_seconds": 63605,
+        "text": "17h 40m",
         "hours": 17,
-        "minutes": 3,
-        "percent": 2.47,
-        "digital": "17:03:26",
+        "minutes": 40,
+        "percent": 2.55,
+        "digital": "17:40:05",
         "color": "#888888"
       },
       {
         "name": "musubi-module",
-        "total_seconds": 58014,
-        "text": "16h 6m",
+        "total_seconds": 58134,
+        "text": "16h 8m",
         "hours": 16,
-        "minutes": 6,
+        "minutes": 8,
         "percent": 2.33,
-        "digital": "16:06:54",
+        "digital": "16:08:54",
         "color": "#888888"
       },
       {
@@ -170,7 +170,7 @@
         "text": "14h 17m",
         "hours": 14,
         "minutes": 17,
-        "percent": 2.07,
+        "percent": 2.06,
         "digital": "14:17:35",
         "color": "#239dad"
       },
@@ -190,7 +190,7 @@
         "text": "12h 37m",
         "hours": 12,
         "minutes": 37,
-        "percent": 1.83,
+        "percent": 1.82,
         "digital": "12:37:43",
         "color": "#d1dbe0"
       },
@@ -210,28 +210,28 @@
         "text": "11h 10m",
         "hours": 11,
         "minutes": 10,
-        "percent": 1.62,
+        "percent": 1.61,
         "digital": "11:10:36",
         "color": "#0060ac"
       },
       {
         "name": "HTML",
-        "total_seconds": 34433,
-        "text": "9h 33m",
+        "total_seconds": 34589,
+        "text": "9h 36m",
         "hours": 9,
-        "minutes": 33,
-        "percent": 1.38,
-        "digital": "09:33:53",
+        "minutes": 36,
+        "percent": 1.39,
+        "digital": "09:36:29",
         "color": "#e34c26"
       },
       {
         "name": "musubi",
-        "total_seconds": 33331,
-        "text": "9h 15m",
+        "total_seconds": 34492,
+        "text": "9h 34m",
         "hours": 9,
-        "minutes": 15,
-        "percent": 1.34,
-        "digital": "09:15:31",
+        "minutes": 34,
+        "percent": 1.38,
+        "digital": "09:34:52",
         "color": "#888888"
       },
       {
@@ -260,7 +260,7 @@
         "text": "7h 25m",
         "hours": 7,
         "minutes": 25,
-        "percent": 1.08,
+        "percent": 1.07,
         "digital": "07:25:55",
         "color": "#888888"
       },
@@ -350,18 +350,18 @@
         "text": "4h 6m",
         "hours": 4,
         "minutes": 6,
-        "percent": 0.6,
+        "percent": 0.59,
         "digital": "04:06:58",
         "color": "#888888"
       },
       {
         "name": "Shell",
-        "total_seconds": 13660,
-        "text": "3h 47m",
+        "total_seconds": 13780,
+        "text": "3h 49m",
         "hours": 3,
-        "minutes": 47,
+        "minutes": 49,
         "percent": 0.55,
-        "digital": "03:47:40",
+        "digital": "03:49:40",
         "color": "#89e051"
       },
       {
@@ -815,6 +815,16 @@
         "color": "#427819"
       },
       {
+        "name": "gitcommit",
+        "total_seconds": 384,
+        "text": "6m",
+        "hours": 0,
+        "minutes": 6,
+        "percent": 0.02,
+        "digital": "00:06:24",
+        "color": "#888888"
+      },
+      {
         "name": "elsa",
         "total_seconds": 379,
         "text": "6m",
@@ -883,16 +893,6 @@
         "percent": 0.01,
         "digital": "00:04:44",
         "color": "#5e5086"
-      },
-      {
-        "name": "gitcommit",
-        "total_seconds": 264,
-        "text": "4m",
-        "hours": 0,
-        "minutes": 4,
-        "percent": 0.01,
-        "digital": "00:04:24",
-        "color": "#888888"
       },
       {
         "name": "Isabelle",
@@ -1355,7 +1355,7 @@
         "color": "#888888"
       }
     ],
-    "streak": 0
+    "streak": 7
   },
   "trust_factor": {
     "trust_level": "blue",
