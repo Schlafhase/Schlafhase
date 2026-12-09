@@ -5,23 +5,23 @@
     "is_coding_activity_visible": true,
     "is_other_usage_visible": true,
     "status": "ok",
-    "start": "2016-12-08T22:54:13Z",
-    "end": "2026-12-08T23:59:59Z",
+    "start": "2016-12-09T08:56:18Z",
+    "end": "2026-12-09T23:59:59Z",
     "range": "all_time",
     "human_readable_range": "All Time",
-    "total_seconds": 2493767,
-    "daily_average": 682,
-    "human_readable_total": "692h 42m 47s",
-    "human_readable_daily_average": "11m 22s",
+    "total_seconds": 2494941,
+    "daily_average": 683,
+    "human_readable_total": "693h 2m 21s",
+    "human_readable_daily_average": "11m 23s",
     "languages": [
       {
         "name": "C#",
-        "total_seconds": 1119682,
-        "text": "311h 1m",
+        "total_seconds": 1119846,
+        "text": "311h 4m",
         "hours": 311,
-        "minutes": 1,
-        "percent": 44.9,
-        "digital": "311:01:22",
+        "minutes": 4,
+        "percent": 44.88,
+        "digital": "311:04:06",
         "color": "#7355dd"
       },
       {
@@ -100,7 +100,7 @@
         "text": "24h 54m",
         "hours": 24,
         "minutes": 54,
-        "percent": 3.6,
+        "percent": 3.59,
         "digital": "24:54:33",
         "color": "#3572A5"
       },
@@ -180,18 +180,18 @@
         "text": "14h 14m",
         "hours": 14,
         "minutes": 14,
-        "percent": 2.06,
+        "percent": 2.05,
         "digital": "14:14:07",
         "color": "#44a51c"
       },
       {
         "name": "INI",
-        "total_seconds": 45463,
-        "text": "12h 37m",
+        "total_seconds": 45717,
+        "text": "12h 41m",
         "hours": 12,
-        "minutes": 37,
-        "percent": 1.82,
-        "digital": "12:37:43",
+        "minutes": 41,
+        "percent": 1.83,
+        "digital": "12:41:57",
         "color": "#d1dbe0"
       },
       {
@@ -305,6 +305,16 @@
         "color": "#888888"
       },
       {
+        "name": "Nix",
+        "total_seconds": 20020,
+        "text": "5h 33m",
+        "hours": 5,
+        "minutes": 33,
+        "percent": 0.8,
+        "digital": "05:33:40",
+        "color": "#7e7eff"
+      },
+      {
         "name": "TypeScript JSX",
         "total_seconds": 19263,
         "text": "5h 21m",
@@ -315,22 +325,12 @@
         "color": "#888888"
       },
       {
-        "name": "Nix",
-        "total_seconds": 19011,
-        "text": "5h 16m",
-        "hours": 5,
-        "minutes": 16,
-        "percent": 0.76,
-        "digital": "05:16:51",
-        "color": "#7e7eff"
-      },
-      {
         "name": "CoffeeScript",
         "total_seconds": 17084,
         "text": "4h 44m",
         "hours": 4,
         "minutes": 44,
-        "percent": 0.69,
+        "percent": 0.68,
         "digital": "04:44:44",
         "color": "#244776"
       },
@@ -1355,7 +1355,7 @@
         "color": "#888888"
       }
     ],
-    "streak": 7
+    "streak": 0
   },
   "trust_factor": {
     "trust_level": "blue",
