@@ -5,13 +5,13 @@
     "is_coding_activity_visible": true,
     "is_other_usage_visible": true,
     "status": "ok",
-    "start": "2016-12-10T02:03:40Z",
-    "end": "2026-12-10T23:59:59Z",
+    "start": "2016-12-11T05:04:17Z",
+    "end": "2026-12-11T23:59:59Z",
     "range": "all_time",
     "human_readable_range": "All Time",
-    "total_seconds": 2495139,
+    "total_seconds": 2495379,
     "daily_average": 683,
-    "human_readable_total": "693h 5m 39s",
+    "human_readable_total": "693h 9m 39s",
     "human_readable_daily_average": "11m 23s",
     "languages": [
       {
@@ -136,12 +136,12 @@
       },
       {
         "name": "Other",
-        "total_seconds": 63605,
-        "text": "17h 40m",
+        "total_seconds": 63845,
+        "text": "17h 44m",
         "hours": 17,
-        "minutes": 40,
-        "percent": 2.55,
-        "digital": "17:40:05",
+        "minutes": 44,
+        "percent": 2.56,
+        "digital": "17:44:05",
         "color": "#888888"
       },
       {
