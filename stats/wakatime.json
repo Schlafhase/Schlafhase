@@ -5,8 +5,8 @@
     "is_coding_activity_visible": true,
     "is_other_usage_visible": true,
     "status": "ok",
-    "start": "2016-12-15T09:16:24Z",
-    "end": "2026-12-15T23:59:59Z",
+    "start": "2016-12-16T05:27:34Z",
+    "end": "2026-12-16T23:59:59Z",
     "range": "all_time",
     "human_readable_range": "All Time",
     "total_seconds": 2500028,
@@ -1365,7 +1365,7 @@
         "color": "#2A6277"
       }
     ],
-    "streak": 1
+    "streak": 0
   },
   "trust_factor": {
     "trust_level": "blue",
