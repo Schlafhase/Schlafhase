@@ -5,13 +5,13 @@
     "is_coding_activity_visible": true,
     "is_other_usage_visible": true,
     "status": "ok",
-    "start": "2016-12-16T05:27:34Z",
+    "start": "2016-12-16T20:39:32Z",
     "end": "2026-12-16T23:59:59Z",
     "range": "all_time",
     "human_readable_range": "All Time",
-    "total_seconds": 2500028,
+    "total_seconds": 2500428,
     "daily_average": 684,
-    "human_readable_total": "694h 27m 8s",
+    "human_readable_total": "694h 33m 48s",
     "human_readable_daily_average": "11m 24s",
     "languages": [
       {
@@ -20,7 +20,7 @@
         "text": "312h 13m",
         "hours": 312,
         "minutes": 13,
-        "percent": 44.96,
+        "percent": 44.95,
         "digital": "312:13:20",
         "color": "#7355dd"
       },
@@ -150,7 +150,7 @@
         "text": "16h 8m",
         "hours": 16,
         "minutes": 8,
-        "percent": 2.33,
+        "percent": 2.32,
         "digital": "16:08:54",
         "color": "#888888"
       },
@@ -250,7 +250,7 @@
         "text": "8h 34m",
         "hours": 8,
         "minutes": 34,
-        "percent": 1.24,
+        "percent": 1.23,
         "digital": "08:34:40",
         "color": "#888888"
       },
@@ -416,12 +416,12 @@
       },
       {
         "name": "INI",
-        "total_seconds": 7614,
-        "text": "2h 6m",
+        "total_seconds": 8014,
+        "text": "2h 13m",
         "hours": 2,
-        "minutes": 6,
-        "percent": 0.3,
-        "digital": "02:06:54",
+        "minutes": 13,
+        "percent": 0.32,
+        "digital": "02:13:34",
         "color": "#d1dbe0"
       },
       {
