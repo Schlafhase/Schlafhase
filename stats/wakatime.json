@@ -5,23 +5,23 @@
     "is_coding_activity_visible": true,
     "is_other_usage_visible": true,
     "status": "ok",
-    "start": "2016-12-20T03:07:00Z",
+    "start": "2016-12-20T16:37:06Z",
     "end": "2026-12-20T23:59:59Z",
     "range": "all_time",
     "human_readable_range": "All Time",
-    "total_seconds": 2512842,
-    "daily_average": 688,
-    "human_readable_total": "698h 42s",
-    "human_readable_daily_average": "11m 28s",
+    "total_seconds": 2516482,
+    "daily_average": 689,
+    "human_readable_total": "699h 1m 22s",
+    "human_readable_daily_average": "11m 29s",
     "languages": [
       {
         "name": "C#",
-        "total_seconds": 1131237,
-        "text": "314h 13m",
+        "total_seconds": 1133812,
+        "text": "314h 56m",
         "hours": 314,
-        "minutes": 13,
-        "percent": 45.02,
-        "digital": "314:13:57",
+        "minutes": 56,
+        "percent": 45.06,
+        "digital": "314:56:52",
         "color": "#7355dd"
       },
       {
@@ -30,7 +30,7 @@
         "text": "56h 40m",
         "hours": 56,
         "minutes": 40,
-        "percent": 8.12,
+        "percent": 8.11,
         "digital": "56:40:07",
         "color": "#083fa1"
       },
@@ -40,7 +40,7 @@
         "text": "41h 1m",
         "hours": 41,
         "minutes": 1,
-        "percent": 5.88,
+        "percent": 5.87,
         "digital": "41:01:30",
         "color": "#555555"
       },
@@ -50,7 +50,7 @@
         "text": "31h 35m",
         "hours": 31,
         "minutes": 35,
-        "percent": 4.53,
+        "percent": 4.52,
         "digital": "31:35:47",
         "color": "#f34b7d"
       },
@@ -60,7 +60,7 @@
         "text": "31h 26m",
         "hours": 31,
         "minutes": 26,
-        "percent": 4.51,
+        "percent": 4.5,
         "digital": "31:26:51",
         "color": "#3178c6"
       },
@@ -70,18 +70,18 @@
         "text": "29h 18m",
         "hours": 29,
         "minutes": 18,
-        "percent": 4.2,
+        "percent": 4.19,
         "digital": "29:18:25",
         "color": "#512be4"
       },
       {
         "name": "JavaScript",
-        "total_seconds": 101289,
-        "text": "28h 8m",
+        "total_seconds": 101687,
+        "text": "28h 14m",
         "hours": 28,
-        "minutes": 8,
-        "percent": 4.03,
-        "digital": "28:08:09",
+        "minutes": 14,
+        "percent": 4.04,
+        "digital": "28:14:47",
         "color": "#f1e05a"
       },
       {
@@ -90,7 +90,7 @@
         "text": "24h 57m",
         "hours": 24,
         "minutes": 57,
-        "percent": 3.58,
+        "percent": 3.57,
         "digital": "24:57:49",
         "color": "#888888"
       },
@@ -100,18 +100,18 @@
         "text": "24h 54m",
         "hours": 24,
         "minutes": 54,
-        "percent": 3.57,
+        "percent": 3.56,
         "digital": "24:54:33",
         "color": "#3572A5"
       },
       {
         "name": "Lua",
-        "total_seconds": 86972,
-        "text": "24h 9m",
+        "total_seconds": 87187,
+        "text": "24h 13m",
         "hours": 24,
-        "minutes": 9,
+        "minutes": 13,
         "percent": 3.46,
-        "digital": "24:09:32",
+        "digital": "24:13:07",
         "color": "#000080"
       },
       {
@@ -120,7 +120,7 @@
         "text": "22h 49m",
         "hours": 22,
         "minutes": 49,
-        "percent": 3.27,
+        "percent": 3.26,
         "digital": "22:49:21",
         "color": "#00ADD8"
       },
@@ -170,7 +170,7 @@
         "text": "14h 17m",
         "hours": 14,
         "minutes": 17,
-        "percent": 2.05,
+        "percent": 2.04,
         "digital": "14:17:35",
         "color": "#239dad"
       },
@@ -200,7 +200,7 @@
         "text": "11h 24m",
         "hours": 11,
         "minutes": 24,
-        "percent": 1.64,
+        "percent": 1.63,
         "digital": "11:24:54",
         "color": "#292929"
       },
@@ -216,12 +216,12 @@
       },
       {
         "name": "HTML",
-        "total_seconds": 37027,
-        "text": "10h 17m",
+        "total_seconds": 38026,
+        "text": "10h 33m",
         "hours": 10,
-        "minutes": 17,
-        "percent": 1.47,
-        "digital": "10:17:07",
+        "minutes": 33,
+        "percent": 1.51,
+        "digital": "10:33:46",
         "color": "#e34c26"
       },
       {
@@ -340,7 +340,7 @@
         "text": "4h 17m",
         "hours": 4,
         "minutes": 17,
-        "percent": 0.62,
+        "percent": 0.61,
         "digital": "04:17:49",
         "color": "#4E9906"
       },
@@ -506,12 +506,12 @@
       },
       {
         "name": "Ignore List",
-        "total_seconds": 4677,
-        "text": "1h 17m",
+        "total_seconds": 4802,
+        "text": "1h 20m",
         "hours": 1,
-        "minutes": 17,
+        "minutes": 20,
         "percent": 0.19,
-        "digital": "01:17:57",
+        "digital": "01:20:02",
         "color": "#000000"
       },
       {
@@ -1375,7 +1375,7 @@
         "color": "#2A6277"
       }
     ],
-    "streak": 1
+    "streak": 2
   },
   "trust_factor": {
     "trust_level": "blue",
