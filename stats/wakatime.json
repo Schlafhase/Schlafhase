@@ -5,23 +5,23 @@
     "is_coding_activity_visible": true,
     "is_other_usage_visible": true,
     "status": "ok",
-    "start": "2016-12-20T16:37:06Z",
-    "end": "2026-12-20T23:59:59Z",
+    "start": "2016-12-21T03:29:44Z",
+    "end": "2026-12-21T23:59:59Z",
     "range": "all_time",
     "human_readable_range": "All Time",
-    "total_seconds": 2516482,
-    "daily_average": 689,
-    "human_readable_total": "699h 1m 22s",
-    "human_readable_daily_average": "11m 29s",
+    "total_seconds": 2522996,
+    "daily_average": 690,
+    "human_readable_total": "700h 49m 56s",
+    "human_readable_daily_average": "11m 30s",
     "languages": [
       {
         "name": "C#",
-        "total_seconds": 1133812,
-        "text": "314h 56m",
-        "hours": 314,
-        "minutes": 56,
-        "percent": 45.06,
-        "digital": "314:56:52",
+        "total_seconds": 1134053,
+        "text": "315h",
+        "hours": 315,
+        "minutes": 0,
+        "percent": 44.95,
+        "digital": "315:00:53",
         "color": "#7355dd"
       },
       {
@@ -30,18 +30,18 @@
         "text": "56h 40m",
         "hours": 56,
         "minutes": 40,
-        "percent": 8.11,
+        "percent": 8.09,
         "digital": "56:40:07",
         "color": "#083fa1"
       },
       {
         "name": "C",
-        "total_seconds": 147690,
-        "text": "41h 1m",
+        "total_seconds": 147810,
+        "text": "41h 3m",
         "hours": 41,
-        "minutes": 1,
-        "percent": 5.87,
-        "digital": "41:01:30",
+        "minutes": 3,
+        "percent": 5.86,
+        "digital": "41:03:30",
         "color": "#555555"
       },
       {
@@ -50,7 +50,7 @@
         "text": "31h 35m",
         "hours": 31,
         "minutes": 35,
-        "percent": 4.52,
+        "percent": 4.51,
         "digital": "31:35:47",
         "color": "#f34b7d"
       },
@@ -60,7 +60,7 @@
         "text": "31h 26m",
         "hours": 31,
         "minutes": 26,
-        "percent": 4.5,
+        "percent": 4.49,
         "digital": "31:26:51",
         "color": "#3178c6"
       },
@@ -70,18 +70,18 @@
         "text": "29h 18m",
         "hours": 29,
         "minutes": 18,
-        "percent": 4.19,
+        "percent": 4.18,
         "digital": "29:18:25",
         "color": "#512be4"
       },
       {
         "name": "JavaScript",
-        "total_seconds": 101687,
-        "text": "28h 14m",
+        "total_seconds": 102451,
+        "text": "28h 27m",
         "hours": 28,
-        "minutes": 14,
-        "percent": 4.04,
-        "digital": "28:14:47",
+        "minutes": 27,
+        "percent": 4.06,
+        "digital": "28:27:31",
         "color": "#f1e05a"
       },
       {
@@ -90,7 +90,7 @@
         "text": "24h 57m",
         "hours": 24,
         "minutes": 57,
-        "percent": 3.57,
+        "percent": 3.56,
         "digital": "24:57:49",
         "color": "#888888"
       },
@@ -100,7 +100,7 @@
         "text": "24h 54m",
         "hours": 24,
         "minutes": 54,
-        "percent": 3.56,
+        "percent": 3.55,
         "digital": "24:54:33",
         "color": "#3572A5"
       },
@@ -126,12 +126,12 @@
       },
       {
         "name": "CSS",
-        "total_seconds": 73976,
-        "text": "20h 32m",
-        "hours": 20,
-        "minutes": 32,
-        "percent": 2.94,
-        "digital": "20:32:56",
+        "total_seconds": 78818,
+        "text": "21h 53m",
+        "hours": 21,
+        "minutes": 53,
+        "percent": 3.12,
+        "digital": "21:53:38",
         "color": "#663399"
       },
       {
@@ -140,7 +140,7 @@
         "text": "17h 52m",
         "hours": 17,
         "minutes": 52,
-        "percent": 2.56,
+        "percent": 2.55,
         "digital": "17:52:44",
         "color": "#888888"
       },
@@ -150,7 +150,7 @@
         "text": "16h 8m",
         "hours": 16,
         "minutes": 8,
-        "percent": 2.31,
+        "percent": 2.3,
         "digital": "16:08:54",
         "color": "#888888"
       },
@@ -160,7 +160,7 @@
         "text": "14h 19m",
         "hours": 14,
         "minutes": 19,
-        "percent": 2.05,
+        "percent": 2.04,
         "digital": "14:19:42",
         "color": "#3D6117"
       },
@@ -180,7 +180,7 @@
         "text": "14h 14m",
         "hours": 14,
         "minutes": 14,
-        "percent": 2.04,
+        "percent": 2.03,
         "digital": "14:14:07",
         "color": "#44a51c"
       },
@@ -190,9 +190,19 @@
         "text": "12h 41m",
         "hours": 12,
         "minutes": 41,
-        "percent": 1.82,
+        "percent": 1.81,
         "digital": "12:41:57",
         "color": "#d1dbe0"
+      },
+      {
+        "name": "HTML",
+        "total_seconds": 41677,
+        "text": "11h 34m",
+        "hours": 11,
+        "minutes": 34,
+        "percent": 1.65,
+        "digital": "11:34:37",
+        "color": "#e34c26"
       },
       {
         "name": "JSON",
@@ -210,19 +220,9 @@
         "text": "11h 18m",
         "hours": 11,
         "minutes": 18,
-        "percent": 1.62,
+        "percent": 1.61,
         "digital": "11:18:46",
         "color": "#0060ac"
-      },
-      {
-        "name": "HTML",
-        "total_seconds": 38026,
-        "text": "10h 33m",
-        "hours": 10,
-        "minutes": 33,
-        "percent": 1.51,
-        "digital": "10:33:46",
-        "color": "#e34c26"
       },
       {
         "name": "musubi",
@@ -250,7 +250,7 @@
         "text": "8h 34m",
         "hours": 8,
         "minutes": 34,
-        "percent": 1.23,
+        "percent": 1.22,
         "digital": "08:34:40",
         "color": "#888888"
       },
@@ -260,7 +260,7 @@
         "text": "7h 31m",
         "hours": 7,
         "minutes": 31,
-        "percent": 1.08,
+        "percent": 1.07,
         "digital": "07:31:00",
         "color": "#0060ac"
       },
@@ -320,7 +320,7 @@
         "text": "5h 21m",
         "hours": 5,
         "minutes": 21,
-        "percent": 0.77,
+        "percent": 0.76,
         "digital": "05:21:03",
         "color": "#888888"
       },
@@ -410,7 +410,7 @@
         "text": "2h 33m",
         "hours": 2,
         "minutes": 33,
-        "percent": 0.37,
+        "percent": 0.36,
         "digital": "02:33:26",
         "color": "#b845fc"
       },
@@ -480,7 +480,7 @@
         "text": "1h 30m",
         "hours": 1,
         "minutes": 30,
-        "percent": 0.22,
+        "percent": 0.21,
         "digital": "01:30:18",
         "color": "#888888"
       },
@@ -845,16 +845,6 @@
         "color": "#3572A5"
       },
       {
-        "name": "cs",
-        "total_seconds": 360,
-        "text": "6m",
-        "hours": 0,
-        "minutes": 6,
-        "percent": 0.01,
-        "digital": "00:06:00",
-        "color": "#888888"
-      },
-      {
         "name": "JET_CLIENT_TEXT",
         "total_seconds": 360,
         "text": "6m",
@@ -866,6 +856,16 @@
       },
       {
         "name": "DockerIgnore file",
+        "total_seconds": 360,
+        "text": "6m",
+        "hours": 0,
+        "minutes": 6,
+        "percent": 0.01,
+        "digital": "00:06:00",
+        "color": "#888888"
+      },
+      {
+        "name": "cs",
         "total_seconds": 360,
         "text": "6m",
         "hours": 0,
@@ -1015,16 +1015,6 @@
         "color": "#888888"
       },
       {
-        "name": "PacmanConf",
-        "total_seconds": 120,
-        "text": "2m",
-        "hours": 0,
-        "minutes": 2,
-        "percent": 0.0,
-        "digital": "00:02:00",
-        "color": "#888888"
-      },
-      {
         "name": "SQL",
         "total_seconds": 120,
         "text": "2m",
@@ -1033,6 +1023,16 @@
         "percent": 0.0,
         "digital": "00:02:00",
         "color": "#e38c00"
+      },
+      {
+        "name": "PacmanConf",
+        "total_seconds": 120,
+        "text": "2m",
+        "hours": 0,
+        "minutes": 2,
+        "percent": 0.0,
+        "digital": "00:02:00",
+        "color": "#888888"
       },
       {
         "name": "FIGlet Font",
@@ -1155,7 +1155,17 @@
         "color": "#005C9C"
       },
       {
-        "name": "Cookie storage file",
+        "name": "C++",
+        "total_seconds": 0,
+        "text": "0m",
+        "hours": 0,
+        "minutes": 0,
+        "percent": 0.0,
+        "digital": "00:00:00",
+        "color": "#f34b7d"
+      },
+      {
+        "name": "confini",
         "total_seconds": 0,
         "text": "0m",
         "hours": 0,
@@ -1163,16 +1173,6 @@
         "percent": 0.0,
         "digital": "00:00:00",
         "color": "#888888"
-      },
-      {
-        "name": "Assembly",
-        "total_seconds": 0,
-        "text": "0m",
-        "hours": 0,
-        "minutes": 0,
-        "percent": 0.0,
-        "digital": "00:00:00",
-        "color": "#6E4C13"
       },
       {
         "name": "Classic ASP",
@@ -1205,7 +1205,7 @@
         "color": "#888888"
       },
       {
-        "name": "confini",
+        "name": "Cookie storage file",
         "total_seconds": 0,
         "text": "0m",
         "hours": 0,
@@ -1215,14 +1215,14 @@
         "color": "#888888"
       },
       {
-        "name": "C++",
+        "name": "Assembly",
         "total_seconds": 0,
         "text": "0m",
         "hours": 0,
         "minutes": 0,
         "percent": 0.0,
         "digital": "00:00:00",
-        "color": "#f34b7d"
+        "color": "#6E4C13"
       },
       {
         "name": "fish",
