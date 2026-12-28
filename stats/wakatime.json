@@ -5,13 +5,13 @@
     "is_coding_activity_visible": true,
     "is_other_usage_visible": true,
     "status": "ok",
-    "start": "2016-12-28T04:10:56Z",
+    "start": "2016-12-28T21:52:23Z",
     "end": "2026-12-28T23:59:59Z",
     "range": "all_time",
     "human_readable_range": "All Time",
-    "total_seconds": 2526157,
+    "total_seconds": 2526277,
     "daily_average": 691,
-    "human_readable_total": "701h 42m 37s",
+    "human_readable_total": "701h 44m 37s",
     "human_readable_daily_average": "11m 31s",
     "languages": [
       {
@@ -20,7 +20,7 @@
         "text": "315h 36m",
         "hours": 315,
         "minutes": 36,
-        "percent": 44.98,
+        "percent": 44.97,
         "digital": "315:36:03",
         "color": "#7355dd"
       },
@@ -80,7 +80,7 @@
         "text": "28h 31m",
         "hours": 28,
         "minutes": 31,
-        "percent": 4.07,
+        "percent": 4.06,
         "digital": "28:31:30",
         "color": "#f1e05a"
       },
@@ -356,12 +356,12 @@
       },
       {
         "name": "Shell",
-        "total_seconds": 13780,
-        "text": "3h 49m",
+        "total_seconds": 13900,
+        "text": "3h 51m",
         "hours": 3,
-        "minutes": 49,
+        "minutes": 51,
         "percent": 0.55,
-        "digital": "03:49:40",
+        "digital": "03:51:40",
         "color": "#89e051"
       },
       {
