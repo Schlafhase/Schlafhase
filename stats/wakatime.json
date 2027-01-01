@@ -5,23 +5,23 @@
     "is_coding_activity_visible": true,
     "is_other_usage_visible": true,
     "status": "ok",
-    "start": "2017-01-01T04:53:43Z",
+    "start": "2017-01-01T19:18:06Z",
     "end": "2027-01-01T23:59:59Z",
     "range": "all_time",
     "human_readable_range": "All Time",
-    "total_seconds": 2545844,
+    "total_seconds": 2546518,
     "daily_average": 697,
-    "human_readable_total": "707h 10m 44s",
+    "human_readable_total": "707h 21m 58s",
     "human_readable_daily_average": "11m 37s",
     "languages": [
       {
         "name": "C#",
-        "total_seconds": 1154893,
-        "text": "320h 48m",
+        "total_seconds": 1155416,
+        "text": "320h 56m",
         "hours": 320,
-        "minutes": 48,
-        "percent": 45.36,
-        "digital": "320:48:13",
+        "minutes": 56,
+        "percent": 45.37,
+        "digital": "320:56:56",
         "color": "#7355dd"
       },
       {
@@ -40,7 +40,7 @@
         "text": "41h 7m",
         "hours": 41,
         "minutes": 7,
-        "percent": 5.82,
+        "percent": 5.81,
         "digital": "41:07:30",
         "color": "#555555"
       },
@@ -140,18 +140,18 @@
         "text": "17h",
         "hours": 17,
         "minutes": 0,
-        "percent": 2.41,
+        "percent": 2.4,
         "digital": "17:00:36",
         "color": "#888888"
       },
       {
         "name": "musubi-module",
-        "total_seconds": 58423,
-        "text": "16h 13m",
+        "total_seconds": 58707,
+        "text": "16h 18m",
         "hours": 16,
-        "minutes": 13,
-        "percent": 2.29,
-        "digital": "16:13:43",
+        "minutes": 18,
+        "percent": 2.31,
+        "digital": "16:18:27",
         "color": "#888888"
       },
       {
@@ -236,12 +236,12 @@
       },
       {
         "name": "musubi",
-        "total_seconds": 34831,
-        "text": "9h 40m",
+        "total_seconds": 35186,
+        "text": "9h 46m",
         "hours": 9,
-        "minutes": 40,
-        "percent": 1.37,
-        "digital": "09:40:31",
+        "minutes": 46,
+        "percent": 1.38,
+        "digital": "09:46:26",
         "color": "#888888"
       },
       {
