@@ -5,23 +5,23 @@
     "is_coding_activity_visible": true,
     "is_other_usage_visible": true,
     "status": "ok",
-    "start": "2017-01-02T04:24:05Z",
+    "start": "2017-01-02T17:45:54Z",
     "end": "2027-01-02T23:59:59Z",
     "range": "all_time",
     "human_readable_range": "All Time",
-    "total_seconds": 2553964,
+    "total_seconds": 2555029,
     "daily_average": 699,
-    "human_readable_total": "709h 26m 4s",
+    "human_readable_total": "709h 43m 49s",
     "human_readable_daily_average": "11m 39s",
     "languages": [
       {
         "name": "C#",
-        "total_seconds": 1162537,
-        "text": "322h 55m",
+        "total_seconds": 1162590,
+        "text": "322h 56m",
         "hours": 322,
-        "minutes": 55,
-        "percent": 45.52,
-        "digital": "322:55:37",
+        "minutes": 56,
+        "percent": 45.5,
+        "digital": "322:56:30",
         "color": "#7355dd"
       },
       {
@@ -30,7 +30,7 @@
         "text": "56h 40m",
         "hours": 56,
         "minutes": 40,
-        "percent": 7.99,
+        "percent": 7.98,
         "digital": "56:40:07",
         "color": "#083fa1"
       },
@@ -40,7 +40,7 @@
         "text": "41h 7m",
         "hours": 41,
         "minutes": 7,
-        "percent": 5.8,
+        "percent": 5.79,
         "digital": "41:07:30",
         "color": "#555555"
       },
@@ -70,7 +70,7 @@
         "text": "28h 33m",
         "hours": 28,
         "minutes": 33,
-        "percent": 4.03,
+        "percent": 4.02,
         "digital": "28:33:30",
         "color": "#f1e05a"
       },
@@ -100,18 +100,18 @@
         "text": "24h 56m",
         "hours": 24,
         "minutes": 56,
-        "percent": 3.52,
+        "percent": 3.51,
         "digital": "24:56:33",
         "color": "#3572A5"
       },
       {
         "name": "Lua",
-        "total_seconds": 87567,
-        "text": "24h 19m",
+        "total_seconds": 88339,
+        "text": "24h 32m",
         "hours": 24,
-        "minutes": 19,
-        "percent": 3.43,
-        "digital": "24:19:27",
+        "minutes": 32,
+        "percent": 3.46,
+        "digital": "24:32:19",
         "color": "#000080"
       },
       {
@@ -136,22 +136,22 @@
       },
       {
         "name": "Other",
-        "total_seconds": 61236,
-        "text": "17h",
+        "total_seconds": 61476,
+        "text": "17h 4m",
         "hours": 17,
-        "minutes": 0,
-        "percent": 2.4,
-        "digital": "17:00:36",
+        "minutes": 4,
+        "percent": 2.41,
+        "digital": "17:04:36",
         "color": "#888888"
       },
       {
         "name": "musubi-module",
-        "total_seconds": 59521,
+        "total_seconds": 59529,
         "text": "16h 32m",
         "hours": 16,
         "minutes": 32,
         "percent": 2.33,
-        "digital": "16:32:01",
+        "digital": "16:32:09",
         "color": "#888888"
       },
       {
@@ -396,12 +396,12 @@
       },
       {
         "name": "Shell",
-        "total_seconds": 9331,
-        "text": "2h 35m",
+        "total_seconds": 9451,
+        "text": "2h 37m",
         "hours": 2,
-        "minutes": 35,
+        "minutes": 37,
         "percent": 0.37,
-        "digital": "02:35:31",
+        "digital": "02:37:31",
         "color": "#89e051"
       },
       {
@@ -426,12 +426,12 @@
       },
       {
         "name": "GLSL",
-        "total_seconds": 7311,
-        "text": "2h 1m",
+        "total_seconds": 7473,
+        "text": "2h 4m",
         "hours": 2,
-        "minutes": 1,
+        "minutes": 4,
         "percent": 0.29,
-        "digital": "02:01:51",
+        "digital": "02:04:33",
         "color": "#5686a5"
       },
       {
